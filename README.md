@@ -2,8 +2,6 @@
 
 **An unofficial Windows recompilation of *Death by Degrees* for PlayStation 2.**
 
-Remember flicking the right stick to attack? We want to bring Nina Williams’ PS2 adventure to PC and give you the choice to keep those controls or put attacks on a button. The original campaign, combat system and game modes are at the heart of the project.
-
 [Development log](PROGRESS.md) · [Announcements and discussion](https://github.com/MercyByDegrees/project-nina/discussions)
 
 ## What works today
