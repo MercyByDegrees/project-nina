@@ -14,7 +14,7 @@ The build is silent, runs below full speed on our test machine and drops some mo
 
 We’re using **static recompilation**. We translate the original game’s instructions ahead of time into code that runs on a PC, then build the support it needs for graphics, audio, input and saves.
 
-We also run the original game in a PS2 emulator to see how each scene should behave. Our next test is to reach the courtyard, dismiss the tutorial prompt and move Nina in all four directions in the Windows build.
+We also run the original game in a PS2 emulator as needed to see how each scene should behave.
 
 ## Planned options
 
@@ -25,12 +25,12 @@ We also run the original game in a PS2 emulator to see how each scene should beh
 | Graphics | Improve backgrounds and character models while preserving the original art direction. |
 | Launcher | Choose your controls, skins and graphics settings before starting the game. |
 
-We’re keeping the scope to the original game and its existing modes.
+Current scope is getting the game fully playable start to finish with enhanced controls and graphics, then gradually adding custom skins, improved backgrounds, possible custom mods (Nina & Anna co-op mode...?)
 
 ## Follow development
 
-Use **Watch** at the top of this repository and include **Discussions** in your notifications to follow milestone posts. You can also [ask a question or share an idea](https://github.com/MercyByDegrees/project-nina/discussions).
+Use **Watch** and **Star** this repository, as it helps me gauge community interest! You can also [ask a question or share an idea](https://github.com/MercyByDegrees/project-nina/discussions).
 
-This repository is for progress updates. The plan is for players to supply their own copy of *Death by Degrees*. Please keep game files and download links out of discussions.
+This repository is for progress updates and eventual release once a playable build is ready. The plan is for players to supply their own copy of *Death by Degrees*. Please keep game files and download links out of discussions.
 
 Project Nina is an unofficial fan project. It is independent of the original developers and publisher and has no official endorsement.
