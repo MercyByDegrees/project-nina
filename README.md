@@ -33,6 +33,6 @@ Current scope is getting the game fully playable start to finish with enhanced c
 
 Use **Watch** and **Star** this repository, as it helps me gauge community interest! You can also [ask a question or share an idea](https://github.com/MercyByDegrees/project-nina/discussions).
 
-This repository is for progress updates and eventual release once a playable build is ready. The plan is for players to supply their own copy of *Death by Degrees*. Please keep game files and download links out of discussions.
+This repository is for progress updates and eventual release once a playable build is ready. The plan is for players to supply their own copy of *Death by Degrees* (USA). Please keep game files and download links out of discussions.
 
 Project Nina is an unofficial fan project. It is independent of the original developers and publisher and has no official endorsement.
