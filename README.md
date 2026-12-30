@@ -8,9 +8,9 @@
 
 ## What works today
 
-**We’ve played through to the save point before the first boss.** In our private Windows build, we finished the courtyard tutorial, cleared the sniper sequence and made it inside the ship. The game now runs with Vulkan graphics, audio and working saves.
+**Played through a chunk of the story mode up to the Prison.** In our private Windows build, we finished the courtyard tutorial, cleared the sniper sequence and made it inside the ship. The game now runs with Vulkan graphics, audio and working saves.
 
-We’re [replaying fights and trips between rooms](PROGRESS.md) to catch crashes and slowdowns. We still need to verify the campaign from start to finish. **There’s no public build or release date yet.**
+We’re [replaying fights and trips between rooms](PROGRESS.md) to catch crashes and slowdowns. We still need to verify the campaign from start to finish. Currently testing improvements such as internal resolution scaling and native 60 FPS. **There’s no public build or release date yet.**
 
 ## How we’re bringing it to PC
 
@@ -22,7 +22,7 @@ We also run the original game in a PS2 emulator as needed to see how each scene 
 
 | Feature | Status |
 | --- | --- |
-| Controls | **Working in tests.** Original keeps right-stick attacks. With Modern on DualSense, aim with the left stick, attack with Square and use Cross to select menu items. |
+| Controls | **Working in tests.** Original keeps right-stick attacks. A Modern control scheme is being tested on DualSense - aim with the left stick, attack with Square and use Circle to perform dodges. |
 | Launcher | **In use for test builds.** Choose a control scheme and set the game volume. Graphics and skin options are planned. |
 | Custom skins | **Planned.** Load alternate outfits and switch back to the originals. |
 | Graphics | **Planned.** Improve backgrounds and character models while preserving the original art direction. |
