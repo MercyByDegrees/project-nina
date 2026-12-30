@@ -6,9 +6,9 @@
 
 ## What works today
 
-**The Windows build reaches the loading screen after New Game.** It boots, plays the opening movie and lets you skip to the title screen. You can navigate the main menu and open Options. The loading icon spins, but the courtyard tutorial hasn’t started in the native build yet.
+**We’ve played through to the save point before the first boss.** In our private Windows build, we finished the courtyard tutorial, cleared the sniper sequence and made it inside the ship. The game now runs with Vulkan graphics, audio and working saves.
 
-The build is silent, runs below full speed on our test machine and drops some movie frames. **There’s no public build or release date yet.**
+We’re [replaying fights and trips between rooms](PROGRESS.md) to catch crashes and slowdowns. We still need to verify the campaign from start to finish. **There’s no public build or release date yet.**
 
 ## How we’re bringing it to PC
 
@@ -16,14 +16,14 @@ We’re using **static recompilation**. We translate the original game’s instr
 
 We also run the original game in a PS2 emulator as needed to see how each scene should behave.
 
-## Planned options
+## Features and plans
 
-| Feature | Goal |
+| Feature | Status |
 | --- | --- |
-| Controls | Keep the original right-stick attacks or aim with the left stick and attack with a button. |
-| Custom skins | Load alternate outfits and switch back to the originals. |
-| Graphics | Improve backgrounds and character models while preserving the original art direction. |
-| Launcher | Choose your controls, skins and graphics settings before starting the game. |
+| Controls | **Working in tests.** Original keeps right-stick attacks. With Modern on DualSense, aim with the left stick, attack with Square and use Cross to select menu items. |
+| Launcher | **In use for test builds.** Choose a control scheme and set the game volume. Graphics and skin options are planned. |
+| Custom skins | **Planned.** Load alternate outfits and switch back to the originals. |
+| Graphics | **Planned.** Improve backgrounds and character models while preserving the original art direction. |
 
 Current scope is getting the game fully playable start to finish with enhanced controls and graphics, then gradually adding custom skins, improved backgrounds, possible custom mods (Nina & Anna co-op mode...?)
 
