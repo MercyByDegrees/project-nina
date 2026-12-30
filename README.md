@@ -1,5 +1,7 @@
 # Project Nina
 
+![Anna and Nina Williams face off across the Project Nina title, with their kicks crossing in the background.](assets/project-nina-faceoff.png)
+
 **An unofficial Windows recompilation of *Death by Degrees* for PlayStation 2.**
 
 [Development log](PROGRESS.md) · [Announcements and discussion](https://github.com/MercyByDegrees/project-nina/discussions)
