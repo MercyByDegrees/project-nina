@@ -16,7 +16,8 @@ We’re [replaying fights and trips between rooms](PROGRESS.md) to catch crashes
 
 We’re using **static recompilation**. We translate the original game’s instructions ahead of time into code that runs on a PC, then build the support it needs for graphics, audio, input and saves.
 
-We also run the original game in a PS2 emulator as needed to see how each scene should behave.
+## Is AI being used?
+Yes. AI is being used as it vastly reduces the time needed for a fresh recompilation, and quickly assists in creating the code for the modern enhancements. However, all direction is being carefully human lead and each subsequent build with a new feature is human-tested and refined before added to the release.
 
 ## Features and plans
 
